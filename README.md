@@ -1,23 +1,11 @@
-# SAMI Foundation Website - Bigger Vision Update
+# SAMI Foundation public website
 
-This website package has been updated to strengthen the long-term vision of SAMI Foundation.
+Public website: https://samifoundationug.org
 
-Main updates included:
+Static HTML/CSS. The repository's CNAME is intentionally preserved. Public pages use no external JavaScript, forms provider, tracking, payment service or fonts. The existing /app/ committee portal remains unchanged; it is excluded from the public sitemap and robots crawl policy, which is not an access-control mechanism. Its independent authorisation and data-security validation require a separate review.
 
-- Updated all main pages to reference the bigger future vision.
-- Expanded `future-projects.html` with the five viable future projects.
-- Added a new section titled "The Bigger Vision: Building Facilities for Long-Term Impact".
-- Explained future facilities needed for larger projects, including:
-  - SAMI Family Support and Special Needs Centre
-  - Child Development and Inclusive Learning Room
-  - Skills Training Workshop
-  - Community Training Kitchen and Nutrition Support Area
-  - Counselling and Family Guidance Room
-  - Emergency Relief and Storage Unit
-  - Administration and Reporting Office
-  - Mobile Outreach Support
-- Explained why future funding may exceed €250,000 as the foundation grows.
-- Updated Home, About, Programmes, Governance, Fund, Donate, and Contact pages to reflect the bigger picture.
-- Kept official documents private and did not add public document downloads.
+Public contact is samifoundationug@gmail.com, via opt-in email drafts. Online payments disabled until official channels have been verified and approved. Programme aims and proposed activities are distinguished from achieved results. Legal incorporation is not presented as NGO Bureau permitting or tax exemption. The dated historical participation statistics on the programmes page are from the first secretary activity report (28 June–25 July 2026). They do not represent current reach or audited impact. No financial statements, specific fundraising totals or private document scans are published.
 
-Upload the full folder or ZIP package to Netlify for deployment.
+Before release: check internal links and anchors, canonical/sitemap, responsive desktop/mobile layout, keyboard navigation, email links, domain and HTTPS. Confirm hosting source/settings before deployment. If GitHub Pages main/root is active, deploy the reviewed commit there; if hosting is external, use its existing authorised deployment workflow. Do not change DNS or custom domain casually.
+
+The original code, assets and portal are preserved on the backup branch `backup/operation-sami-2026-12-28` from main SHA `7eefb98d46de2a6379dc1303f7050dd5eea86a91`.
