@@ -2,7 +2,7 @@
 
 Public website: https://samifoundationug.org
 
-Static HTML/CSS. The repository's CNAME is intentionally preserved. Public pages use no external JavaScript, forms provider, tracking, payment service or fonts. The existing /app/ committee portal remains unchanged; it is excluded from the public sitemap and robots crawl policy, which is not an access-control mechanism. Its independent authorisation and data-security validation require a separate review.
+Static HTML/CSS. The repository's CNAME is intentionally preserved. The original logo PNG is preserved for metadata/favicons; page imagery uses a 650×650 optimized WebP for faster loading. Public pages use no external JavaScript, forms provider, tracking, payment service or fonts. The existing /app/ committee portal remains unchanged; it is excluded from the public sitemap and robots crawl policy, which is not an access-control mechanism. Its independent authorisation and data-security validation require a separate review.
 
 Public contact is samifoundationug@gmail.com, via opt-in email drafts. Online payments disabled until official channels have been verified and approved. Programme aims and proposed activities are distinguished from achieved results. Legal incorporation is not presented as NGO Bureau permitting or tax exemption. The dated historical participation statistics on the programmes page are from the first secretary activity report (28 June–25 July 2026). They do not represent current reach or audited impact. No financial statements, specific fundraising totals or private document scans are published.
 
